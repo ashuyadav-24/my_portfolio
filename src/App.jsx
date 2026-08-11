@@ -156,7 +156,7 @@ function App() {
 
       <header className="nav">
         <button className="brand" onClick={() => go("home")}>
-          <span>AS</span>
+          <span>ASHUTOSH SINGH</span>
         </button>
 
         <nav className={`nav-links ${menu ? "open" : ""}`}>
